@@ -1,0 +1,4 @@
+*.py -text
+*.md text eol=lf
+*.pem -text
+examples/FTP/test.txt -text

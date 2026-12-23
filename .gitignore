@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+*.mpy
+.env*
+secrets.py
+*.key
+*.crt
+*.der
+*.p12
+*.pfx
+*.pem
+!/certs/AmazonRootCA1.pem
+!/certs/gts_root_r1.pem
+!/certs/httpbin_ca.pem
+.vscode/
+.idea/
+.DS_Store
